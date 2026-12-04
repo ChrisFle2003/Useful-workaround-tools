@@ -15,3 +15,7 @@ HTML-Program: easy usage Frontend and only Javascript based
 Only Shell and Python based
 - https://github.com/ChrisFle2003/PDF-Color-Changer_Python
 ---
+
+Linux, Windows and Powershell Cheat-Sheet:
+- https://github.com/ChrisFle2003/Bash-CMD-PowerShell-Cheat-Sheet
+---
